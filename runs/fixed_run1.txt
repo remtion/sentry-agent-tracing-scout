@@ -1,0 +1,13 @@
+[step 0] model=gemini-3.5-flash-lite prompt_tokens=345 output_tokens=36 latency=0.78s
+[step 1] model=gemini-3.5-flash-lite prompt_tokens=1881 output_tokens=40 latency=0.56s
+[step 2] model=gemini-3.5-flash-lite prompt_tokens=1988 output_tokens=72 latency=0.57s
+[step 3] model=gemini-3.5-flash-lite prompt_tokens=2078 output_tokens=76 latency=0.61s
+[step 4] model=gemini-3.5-flash-lite prompt_tokens=2172 output_tokens=89 latency=0.60s
+[step 5] model=gemini-3.5-flash-lite prompt_tokens=2279 output_tokens=65 latency=0.55s
+[step 6] model=gemini-3.5-flash-lite prompt_tokens=2362 output_tokens=87 latency=0.63s
+[contest-scout fixed] 4 findings, 4.4s, conversation=scout-fixed-run1
+  - Sentry Agent Tracing Challenge | submission_deadline | December 27, 2026
+  - Sentry Agent Tracing Challenge | entry_fee | Free (No fee mentioned / free Developer plan includes Agent Tracing)
+  - Sentry Agent Tracing Challenge | ai_policy | The challenge itself is about picking an AI agent, tracing it with Sentry Agent Tracing, and writing about what the trac
+  - Sentry Agent Tracing Challenge | eligibility_korea | unknown
+SUMMARY: Checked the Sentry Agent Tracing Challenge on DEV. Submission deadline is December 27, 2026. Entry fee is free. AI use is central to the challenge (tracing an AI agent). South Korea eligibility is unknown because the official rules page returned a 404 error and the main page points to the official challenge rules for eligibility details.
